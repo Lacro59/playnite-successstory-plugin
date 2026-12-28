@@ -175,7 +175,7 @@ namespace SuccessStory.Clients
                 }
 
                 // If no achievements were obtained from Steam API, try Exophase fallback
-                if (!gameAchievements.HasAchievements)
+                if (!gameAchievements.HasAchievements && !PluginDatabase.PluginSettings.Settings.SkipSteamThirdPartyLookups)
                 {
                     try
                     {

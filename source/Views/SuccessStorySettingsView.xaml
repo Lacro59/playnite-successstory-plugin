@@ -75,6 +75,10 @@
                                 </Border>
                             </Expander.Content-->
                         </Expander>
+                        <CheckBox Margin="30,0,0,5" IsChecked="{Binding Settings.SkipSteamThirdPartyLookups}"
+                                  Visibility="{Binding ElementName=PART_STEAM, Path=IsChecked, Converter={StaticResource BooleanToVisibilityConverter}}">
+                            <Label Content="{DynamicResource LOCSuccessStorySkipSteamThirdPartyLookups}" />
+                        </CheckBox>
 
                         <Expander AttachedProperties:ExpanderAttachedProperties.HideExpanderArrow="True" Margin="0,10,0,0"
                                   Visibility="{Binding Settings.PluginState.GogIsEnabled, Converter={StaticResource BooleanToVisibilityConverter}}">
