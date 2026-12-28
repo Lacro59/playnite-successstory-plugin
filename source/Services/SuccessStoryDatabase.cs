@@ -533,6 +533,12 @@ namespace SuccessStory.Services
         /// </summary>
         private GameAchievements SetEstimateTimeToUnlock(Game game, GameAchievements gameAchievements, CancellationToken cancellationToken = default)
         {
+            if (game != null && PluginSettings.Settings.SkipSteamThirdPartyLookups &&
+                GetAchievementSource(PluginSettings.Settings, game) == AchievementSource.Steam)
+            {
+                return gameAchievements;
+            }
+
             // Use Task.Run to offload to thread pool and avoid capturing sync context
             return Task.Run(() => SetEstimateTimeToUnlockAsync(game, gameAchievements, cancellationToken)).GetAwaiter().GetResult();
         }

@@ -80,6 +80,7 @@ Associate the platform in the plugin settings</sys:String>
 
     <sys:String x:Key="LOCSuccessStoryEnablePSN">启用 PSN 成就</sys:String>
     <sys:String x:Key="LOCSuccessStoryEnableSteam">启用 Steam 成就</sys:String>
+    <sys:String x:Key="LOCSuccessStorySkipSteamThirdPartyLookups">跳过 Steam 成就的第三方补查和解锁时间估算</sys:String>
     <sys:String x:Key="LOCSuccessStoryEnableGog">启用 GOG 成就</sys:String>
     <sys:String x:Key="LOCSuccessStoryEnableEpic">启用 Epic 成就</sys:String>
     <sys:String x:Key="LOCSuccessStoryEnableEa">Enable EA achievements</sys:String>
